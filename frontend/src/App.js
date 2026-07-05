@@ -33,7 +33,7 @@ function App() {
     setError("");
     setResult(null);
     try {
-      const res = await axios.post("http://localhost:8000/review", {
+      const res = await axios.post("https://ai-code-reviewer-production-3e2d.up.railway.app/review", {
         code,
         language,
       });
